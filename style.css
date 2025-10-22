@@ -1,3 +1,4 @@
+/* Calculator container */
 .calculator {
   max-width: 320px;
   margin: 2rem auto;
@@ -7,6 +8,7 @@
   box-shadow: 0 5px 15px rgba(0,0,0,0.2);
 }
 
+/* Result display */
 .result-display {
   font-size: 2rem;
   background: #fff;
@@ -17,6 +19,7 @@
   min-height: 50px;
 }
 
+/* History display */
 .history-panel {
   font-size: 0.85rem;
   color: #666;
@@ -26,12 +29,14 @@
   overflow-y: auto;
 }
 
+/* Button grid */
 .buttons {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 0.5rem;
 }
 
+/* Button styling */
 .btn {
   padding: 0.8rem;
   font-size: 1.2rem;
